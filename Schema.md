@@ -5,7 +5,7 @@
 |email|string|not null, indexed, unique|
 |password_digest|string|not null, unique|
 |session_token|string|not null, indexed, unique|
-|portfolio_value|float|default: 1000|
+|portfolio_value|float|default: 1000000|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 * id is primary key
