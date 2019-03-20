@@ -5,7 +5,7 @@
 |email|string|not null, indexed, unique|
 |password_digest|string|not null, unique|
 |session_token|string|not null, indexed, unique|
-|portfolio_value|integer|default: 1000|
+|portfolio_value|float|default: 1000|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 * id is primary key
@@ -39,6 +39,8 @@
 |transaction_type|string|not null|
 |price|float|not null|
 |shares|integer|not null|
+|date|datetime|not null|
+|portfolio_value|float|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 * user_id is foreign key association to users table
