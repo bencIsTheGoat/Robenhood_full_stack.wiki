@@ -1,4 +1,4 @@
-## Users
+## Users Table
 |Column Name|Data Type|Details|
 |-----------|---------|-------|
 |id|integer|not null, primary key|
