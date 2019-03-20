@@ -6,6 +6,8 @@
 |password_digest|string|not null, unique|
 |session_token|string|not null, indexed, unique|
 |portfolio_value|integer|default: 1000|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
 * id is primary key
 * email, password_digest, password_digest are unique
 * email and session_token are indexed
@@ -24,22 +26,32 @@
 |market_cap|float||
 |pe_ratio|float||
 |dividend_yield|float||
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
 * id is primary key
 * name and ticker are indexed
 ## Transactions Table
 |Column Name|Data Type|Details|
 |-----------|---------|-------|
 |id|integer|not null, primary key|
-|company_id|integer|not null, foreign key|
+|user_id|integer|not null, foreign key, indexed|
+|company_id|integer|not null, foreign key, indexed|
 |transaction_type|string|not null|
 |price|float|not null|
 |shares|integer|not null|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+* user_id is foreign key association to users table
 * company_id is foreign key association to companies table
+* user_id and company_id are both indexed
 ## Watchlist Table
 |Column Name|Data Type|Details|
 |-----------|---------|-------|
 |id|integer|not null, primary key|
-|user_id|integer|not null, foreign key|
-|company_id|integer|not null, foreign key|
+|user_id|integer|not null, foreign key, indexed|
+|company_id|integer|not null, foreign key, indexed|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
 * user_id is foreign key association to users table
 * company_id is foreign key association to companies table
+* user_id and company_id are both indexed
