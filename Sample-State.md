@@ -33,14 +33,21 @@
                          user_id: 1,
                          company_id: 1,
                          },
+              }
   errors: {
            login: ["Invalid username or password"],
            transaction: ["Insufficient funds"],
            search: ["Company not found"],
-           watchlist: ["Company already in watchlist"]},
-  ui: {},
-  session: {} 
-}}
+           watchlist: ["Company already in watchlist"]
+           },
+  ui: {
+       loading: true
+        },
+  session: {
+            id: 1
+            } 
+  }
+}
 
 
 ```
