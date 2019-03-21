@@ -27,13 +27,19 @@
                             price: 194.58,
                             shares: 350,
                             date: 01-01-2020,
-
-},
+                            },
              watchlist: {
                          id: 1,
                          user_id: 1,
                          company_id: 1,
                          },
+  errors: {
+           login: ["Invalid username or password"],
+           transaction: ["Insufficient funds"],
+           search: ["Company not found"],
+           watchlist: ["Company already in watchlist"]},
+  ui: {},
+  session: {} 
 }}
 
 
