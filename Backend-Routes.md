@@ -10,7 +10,7 @@
 |Request|Route|Info|
 |-------|-----|----|
 |POST|/api/session|login user|
-|DELETE|/api/session/|logout user|
+|DELETE|/api/session|logout user|
 
 **Transactions Routes**
 
