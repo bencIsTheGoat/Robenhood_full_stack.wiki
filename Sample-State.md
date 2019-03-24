@@ -4,6 +4,8 @@
            { users: {
                      id: 1,
                      email: tonyblair@uk.gov.com,
+                     first_name: Tony,
+                     last_name: Blair,
                      portfolio_value: 1000000, 
                      transactions: [5, 6, 10],
                      watchlist: [3, 8, 2]
