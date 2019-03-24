@@ -1,29 +1,29 @@
 **Splash Page**
-* /
+*     /
     * Displays login and signup options with graphics (if logged out)
 
 **Login Page**
-* /login
+*     /login
     * Displays login form
 
 **Sign Up Page**
-* /signup
+*     /signup
     * Displays signup form 
 
 **Home Page**
-* /
+*     /
     * Displays users portfolio performance information on chart
     * Displays list of stocks owned to the right of chart with all stocks on watchlist directly under
     * Displays list of news updates directly under the chart
 
 **Stock Show Page**
-* /ticker
+*     /ticker
     * Displays individual stock performance on chart
     * Displays buy/sell form to the right of the chart
     * Displays stock information directly under the chart
     * Displays ownership statistics information under chart if stock is owned
 
 **Account**
-* /account
+*     /account
     * Displays portfolio information
     * Displays list of stocks owned with purchase data
