@@ -15,6 +15,7 @@
 * first_name, last_name, email and session_token are indexed
 * user has_many transactions
 * user has_one watchlist
+* user has_many companies thru :transactions with source :company
 ## Companies Table
 |Column Name|Data Type|Details|
 |-----------|---------|-------|
