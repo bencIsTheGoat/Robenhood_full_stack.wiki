@@ -8,7 +8,7 @@
                      last_name: Blair,
                      portfolio_value: 1000000, 
                      transactions: [5, 6, 10],
-                     watchlist: [3, 8, 2]
+                     watchlist: 1
                       },
              companies: {
                          id: 1,
