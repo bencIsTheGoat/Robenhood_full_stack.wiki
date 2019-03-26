@@ -7,7 +7,7 @@
 |last_name|string|not null, indexed
 |password_digest|string|not null, unique|
 |session_token|string|not null, indexed, unique|
-|portfolio_value|float|default: 1000000, not null|
+|portfolio_value|float|default: 0, not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 * id is primary key
