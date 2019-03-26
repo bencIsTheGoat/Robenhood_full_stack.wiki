@@ -25,7 +25,6 @@
 |-------|-----|----|
 |GET|/api/companies/:id|return specific company info|
 |POST|/api/companies|adds company to database|
-|DELETE|/api/companies|removes company from database|
 |PATCH|/api/companies/:id|updates specific company information|
 
 **Watchlist Routes**
