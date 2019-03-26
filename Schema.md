@@ -22,15 +22,6 @@
 |id|integer|not null, primary key|
 |name|string|not null, indexed|
 |ticker|string|not null, indexed|
-|price|float|not null|
-|description|text||
-|ceo|string||
-|employees|integer||
-|headquarters|string||
-|founded|integer||
-|market_cap|float||
-|pe_ratio|float||
-|dividend_yield|float||
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 * id is primary key
