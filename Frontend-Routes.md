@@ -17,7 +17,7 @@
     * Displays list of news updates directly under the chart
 
 **Stock Show Page**
-*     /ticker
+*     /:ticker
     * Displays individual stock performance on chart
     * Displays buy/sell form to the right of the chart
     * Displays stock information directly under the chart
