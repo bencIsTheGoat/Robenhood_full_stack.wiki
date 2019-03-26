@@ -31,7 +31,6 @@
 
 |Request|Route|Info|
 |-------|-----|----|
-|GET|/api/users/:id/watchlist/:id|return company on watchlist|
-|POST|/api/users/:id/watchlist|adds watchlist item to database|
-|DELETE|/api/users/:id/watchlist/:id|removes watchlist item from database|
-|PATCH|/api/users/:id/watchlist/:id|updates watchlist info in database|
+|GET|/api/watchlists/:user_id|return user's watchlist|
+|POST|/api/watchlists/:watchlist_id/company/:id|adds watchlist item to database|
+|DELETE|/api/watchlists/:watchlist_id/company/:id|removes watchlist item from database|
