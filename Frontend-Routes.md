@@ -11,7 +11,7 @@
     * Displays signup form 
 
 **Home Page**
-*     /
+*     /home
     * Displays users portfolio performance information on chart
     * Displays list of stocks owned to the right of chart with all stocks on watchlist directly under
     * Displays list of news updates directly under the chart
